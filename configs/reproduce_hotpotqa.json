@@ -1,0 +1,36 @@
+{
+  "models": {
+    "llm_model_name": "qwen3-30b-a3b-instruct-2507",
+    "llm_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "embedding_model_name": "Qwen/Qwen3-Embedding-8B",
+    "embedding_base_url": "https://api.siliconflow.cn/v1"
+  },
+  "paths": {
+    "corpus_file": "dataset/hotpotqa_corpus.json",
+    "qa_file": "dataset/hotpotqa.json",
+    "working_dir": "runs/hotpotqa/kg",
+    "output_file": "runs/hotpotqa/results.json"
+  },
+  "runtime": {
+    "batch_size": 16,
+    "max_concurrency": 6,
+    "corpus_limit": 0,
+    "mode": "2wiki",
+    "limit": 0
+  },
+  "retrieval_config": {
+    "top_k_kycandidate": 8,
+    "subgraph_hop_count": 6,
+    "dijkstra_max_steps": 10,
+    "node_min_weight": 0.01,
+    "node_default_weight": 1.0,
+    "completeness_penalty_factor": 1,
+    "top_k_trees": 2,
+    "bfs_step": 6,
+    "bfs_min_k": 2,
+    "wheather_use_llm_bfs": true,
+    "use_anchor_specialization": true,
+    "use_schema_relaxation": true,
+    "use_ceg_ranking": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "models": {
+    "llm_model_name": "your-chat-model",
+    "llm_base_url": "https://your-llm-endpoint/v1",
+    "embedding_model_name": "your-embedding-model",
+    "embedding_base_url": "https://your-embedding-endpoint/v1"
+  },
+  "paths": {
+    "corpus_file": "path/to/corpus.json",
+    "qa_file": "path/to/qa.json",
+    "working_dir": "runs/custom/kg",
+    "output_file": "runs/custom/results.json"
+  },
+  "runtime": {
+    "batch_size": 16,
+    "max_concurrency": 6,
+    "corpus_limit": 0,
+    "mode": "default",
+    "limit": 0
+  },
+  "retrieval_config": {
+    "top_k_kycandidate": 8,
+    "subgraph_hop_count": 6,
+    "dijkstra_max_steps": 10,
+    "node_min_weight": 0.01,
+    "node_default_weight": 1.0,
+    "completeness_penalty_factor": 1,
+    "top_k_trees": 2,
+    "bfs_step": 6,
+    "bfs_min_k": 2,
+    "wheather_use_llm_bfs": true,
+    "use_anchor_specialization": true,
+    "use_schema_relaxation": true,
+    "use_ceg_ranking": true
+  }
+}

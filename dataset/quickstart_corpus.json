@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Lina Chen",
+    "text": "Dr. Lina Chen is a machine learning researcher at Arcadia AI. She studies graph retrieval and retrieval-augmented generation. She leads the knowledge systems group at Arcadia AI."
+  },
+  {
+    "title": "Marco Li",
+    "text": "Marco Li is a PhD student advised by Lina Chen. He works on efficient indexing for knowledge graphs and collaborates with the knowledge systems group."
+  },
+  {
+    "title": "Arcadia AI",
+    "text": "Arcadia AI is a research lab in Seattle focused on large language models, graph retrieval, and knowledge-intensive applications."
+  }
+]
