@@ -5,6 +5,12 @@ for Black-Box Knowledge Graphs**.
 
 - Paper: [arXiv:2603.20309](https://arxiv.org/abs/2603.20309)
 
+If you have any questions or would like to chat, feel free to contact me at
+`azula_fire@163.com` or `dpan457@connect.hkust-gz.edu.cn`. WeChat is also
+fine: `Azula_Fire`. I am also happy to discuss anything related to retrieval
+or GraphRAG.
+
+
 <p align="center">
   <img src="assets/main.png" alt="BubbleRAG overview" width="900">
 </p>
