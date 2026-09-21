@@ -282,6 +282,7 @@ BFS_PROMPT = """
 You are a **Knowledge Graph Reasoning Strategist**.  
 Your job is **not to answer** the query but to guide a multi-hop reasoning process by selecting the **most promising next nodes** from the given candidates.  
 From the `candidates`, choose **at least {k} nodes** that best bridge the gap between the **current context** and the **query goal**. **More is okay**.
+You can stop if info is sufficient to answer user query.
 
 ---
 
